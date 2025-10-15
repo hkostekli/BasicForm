@@ -1,0 +1,12 @@
+basic.exe: 000063AC: 17:19:33 []:>--------------------------------------------------------------<
+basic.exe: 000063AC: 17:19:33 [TUniServerModule]:Server First Init.
+basic.exe: 000063AC: 17:19:33 [TUniServerModule]:Debug Mode = ON
+basic.exe: 000063AC: 17:19:33 [TUniServerModule]:Starting HTTP Server on Port: 8077...
+basic.exe: 000063AC: 17:19:33 [TUniServerModule]:HTTP Server Started on Port: 8077
+basic.exe: 00002D34: 17:19:57 [HandleFileRequest[127.0.0.1]]:File not found: C:\Works\GitProjects\Mobile\Basic Form\favicon.ico
+basic.exe: 00003468: 17:23:37 [HandleFileRequest[192.168.0.27]]:File not found: C:\Works\GitProjects\Mobile\Basic Form\favicon.ico
+basic.exe: 00004FF0: 17:40:05 [192.168.0.27]:EUniSessionException : Invalid session or session Timeout. : Addr: $007046DF
+basic.exe: 00004860: 17:40:06 [192.168.0.27]:EUniSessionException : Invalid session or session Timeout. : Addr: $007046DF
+basic.exe: 000057CC: 17:40:06 [192.168.0.27]:EUniSessionException : Invalid session or session Timeout. : Addr: $007046DF
+basic.exe: 00005274: 17:40:07 [192.168.0.27]:EUniSessionException : Invalid session or session Timeout. : Addr: $007046DF
+basic.exe: 00005DC4: 17:40:07 [192.168.0.27]:EUniSessionException : Invalid session or session Timeout. : Addr: $007046DF
